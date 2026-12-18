@@ -11,6 +11,7 @@ module.exports = class GenerateDomId {
   constructor(baseId) {
     this._id = baseId;
     this._number = 1;
+    this._last = null;
   }
 
   /**
@@ -20,6 +21,7 @@ module.exports = class GenerateDomId {
   inc() {
     var id = this._id+'_'+this._number;
     this._number++;
+    this._last = id;
     return id;
   }
 
@@ -33,10 +35,12 @@ module.exports = class GenerateDomId {
 
   /**
    * getSub:
-   * @return {Generate_id}: create sub id with base as current id
+   * @return {GenerateDomId}: create sub id with base as current id
    */
   getSub() {
-    var id = this._id+'_'+(this._number - 1);
-    return new GenerateDomId(id);
+    if (this._last === null) {
+      throw new Error('getSub() requires a generated id, call inc() first');
+    }
+    return new GenerateDomId(this._last);
   }
 };

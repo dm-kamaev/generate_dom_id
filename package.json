@@ -1,6 +1,6 @@
 {
   "name": "generate_dom_id",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "Generate ids for html code",
   "keywords": [
     "id for DOM",
@@ -11,7 +11,7 @@
     "test": "test"
   },
   "scripts": {
-    "test": "./node_modules/.bin/mocha test/test.js"
+    "test": "node --test test/test.js"
   },
   "author": "dm-kamaev",
   "license": "ISC",
@@ -21,8 +21,5 @@
   },
   "engines": {
     "node": ">=6.0.0"
-  },
-  "devDependencies": {
-    "mocha": "5.2.0"
   }
 }

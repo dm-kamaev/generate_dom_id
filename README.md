@@ -12,6 +12,8 @@ This module facilitates generate ids for dom elements
 
 ## Examples
 
+`baseId` must be a valid HTML id (no spaces or quotes). `getSub()` needs at least one `inc()` (or string use) first: it nests under the last generated id.
+
 ```javascript
   const GenerateDomId = require('../generate_dom_id');
 
@@ -57,7 +59,7 @@ This module facilitates generate ids for dom elements
     var id = gen.inc();
     var html =
     `<div>
-        <button id=${gen}>Remove</button>
+        <button id=${id}>Remove</button>
      </div>`;
     return id;
   }
