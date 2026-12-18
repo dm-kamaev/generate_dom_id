@@ -1,5 +1,7 @@
 # generate_dom_id
 
+[![npm version](https://img.shields.io/npm/v/generate_dom_id.svg)](https://www.npmjs.com/package/generate_dom_id) [![Build](https://github.com/dm-kamaev/generate_dom_id/actions/workflows/github-actions.yml/badge.svg)](https://github.com/dm-kamaev/generate_dom_id/actions) ![Coverage](https://github.com/dm-kamaev/generate_dom_id/blob/master/badges/coverage.svg) [![Context7](https://img.shields.io/badge/Docs-Context7-0b2540)](https://context7.com/dm-kamaev/generate_dom_id)
+
 This module facilitates generate ids for dom elements
 
 ## Getting Started
